@@ -32,17 +32,24 @@ info:
     * Web site https://zxinfo.dk - a modern full featured web site build using Vue.js and Vuetify.
     * [SpectrumComputing](https://spectrumcomputing.co.uk) - the largest archive of software (games, electronic press, system programs, pc tools) for the ZX Spectrum.
     * [Virtual TR-DOS](https://vtrd.in/) - the largest archive of software (games, electronic press, system programs, pc tools) for the ZX Spectrum with TR-DOS.
-    * [ZX-Next-Unite](https://github.com/jclauzel/ZX-Next-Unite) - A cross-platform (Windows, Linux, macOS) graphical front-end that unites two great ZX Spectrum Next tools in a single utility — Hdfm-Gooey and NextSync.
     * WoSC https://worldofspectrum.net - WoSC (WOS Classic) is the spiritual successor to the legendary World Of Spectrum site.
-    * Android ZX App[Google Play](https://play.google.com/store/apps/details?id=com.bricboys.zxapp) - ZX Spectrum stuff search engine
     * ZXInfo file browser [GitHub](https://github.com/thomasheckmann/zxinfo-file-browser) - kind of a "Picasa for ZX Spectrum emulator files".
+
+    * [ZX Tape Player App](https://github.com/d00rsfan/zx_tape_player) - Cross platform TZX/TAP player for iOS and Android.
     * [Tape Loader](https://ejssoft.pt/start.php?funcao=48#tapeloader) - play TAP or TZX back to your computer.
-    * ZX Tape Player App [GitHub](https://github.com/d00rsfan/zx_tape_player) - Cross platform TZX/TAP player for iOS and Android.
+    * [TZX Tape Player](https://github.com/juanpuertolla/TZX-Tape-Player) - An Android TZX tape player designed for real ZX Spectrum computers.
+
+    * Emulator [ZEsarUX](https://github.com/chernandezba/zesarux) - ZX Second-Emulator And Released for UniX.
+    * [Zedex](https://github.com/dimitriuz/zedex) - A modern ZX Spectrum emulator.
+
+    * [Picomenu](https://github.com/tukicat/Picomenu) - The picoFace is an inexpensive device for the ZX Spectrum that uses a Raspberry Pi Pico to provide Multiface style functionality.
     * Microdrive Emulator [OqtaDrive](https://oqtadrive.org/01.overview/features/) - emulates a bank of 8 Microdrives for use with a Sinclair ZX Spectrum with Interface 1, or with a Sinclair QL.
+    * [ZX-Next-Unite](https://github.com/jclauzel/ZX-Next-Unite) - A cross-platform (Windows, Linux, macOS) graphical front-end that unites two great ZX Spectrum Next tools in a single utility — Hdfm-Gooey and NextSync.
+
     * [Skyscraper](https://gemba.github.io/skyscraper/SCRAPINGMODULES/#zxinfo-formerly-world-of-spectrum) - maintain metadata for your files.
     * ZX Spectrum Frontend Meta Generator [GitHub](https://github.com/leemm/zxspectrum-meta-generator) - Create your metadata for various emulator frontends.
     * Virtual Filesystem [ZXDBFS](https://www.hermitretro.com/zxdbfs.html) - a filesystem-like environment enabling you to search and load games seamlessly over the Internet through a standard file interface.
-    * Emulator [ZEsarUX](https://github.com/chernandezba/zesarux) - ZX Second-Emulator And Released for UniX.
+    * Android ZX App[Google Play](https://play.google.com/store/apps/details?id=com.bricboys.zxapp) - ZX Spectrum stuff search engine
     * SpeccyBot https://github.com/druellan/speccybot - an interactive chat bot for Telegram that allows searching online for Spectrum related information.
     * ZXInfoTV [AppleTV](https://github.com/thomasheckmann/zxinfo-tv) - PoC for a video focused experiece for your AppleTV. (No longer )
 
